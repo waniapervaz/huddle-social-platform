@@ -1,9 +1,8 @@
 
-
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "https://huddle-backend-seven.vercel.app/api"
+  baseURL: "https://huddle-backend-api-cyan.vercel.app/api"
 });
 
 api.interceptors.request.use((config) => {
